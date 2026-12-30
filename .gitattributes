@@ -1,0 +1,4 @@
+/index.html -text
+/slides/** binary
+*.md text eol=lf
+*.py text eol=lf
